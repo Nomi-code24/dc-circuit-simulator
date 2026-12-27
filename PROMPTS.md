@@ -256,5 +256,11 @@ Work systematically:
 **Most importantly, do not stop after creating the user interface. The circuit editor, electrical connections, component configuration, switch functionality, and simulation engine must work together as one integrated application.**
 
 
+#PROMPT 3
+modify it accordingly to the points given below. editor and animation:
 
+* Rotate · Delete and Undo · Save, reload, Load (same circuit, same answer)
+* Switch: open 0 mA, closed 6 mA, flips while running
+* Moving current dots (direction, faster for more current) and live V/I labels
+* One extra: current source, meters, power table, "check my answer", image export or circuit library
 
