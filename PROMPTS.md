@@ -264,3 +264,40 @@ modify it accordingly to the points given below. editor and animation:
 * Moving current dots (direction, faster for more current) and live V/I labels
 * One extra: current source, meters, power table, "check my answer", image export or circuit library
 
+# PROMPT 4
+
+In index v3, do the following additions  
+ op-amp (ideal, output limited to ±12 V; lab manual circuits, DC inputs)
+
+* [ ] Follower on a 12 V divider (6k, 3k, 1k, 1k, 1k): 6, 3, 2, 1 V
+   * Inverting, 1 V in, Rin 1 kΩ, Rf 1k/5k/10k: −1, −5, −10 V
+*Non-inverting, 3 V in, 1 kΩ to ground, Rf 1k/2k/3k: 6, 9, 12 V
+Summing, 9 V and 1 V through 1 kΩ each, Rf 1 kΩ: −10 V (with 4 V: stops at −12 V)
+Difference, 9 V to + via 470/470 Ω, 3 V to − via 1 kΩ, Rf 1 kΩ: 6 V.
+Add the thevinine and norton equivalent circuit options plus solve the uncaught error : ResizeObserver loop completed with undelivered notifications.In the thevinine and norton circuit options,it must solve the circuits like done by a human, all the calculations.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
